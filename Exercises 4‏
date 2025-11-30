@@ -1,0 +1,122 @@
+#include <iostream>
+using namespace std;
+template<class t>
+t add(t a, t b) {
+	return a + b;
+}
+template<class t>
+t sub(t a, t b) {
+	return a - b;
+}
+template<class t>
+t multiply(t a, t b) {
+	return a * b;
+}
+template<class t>
+t divide(t a, t b) {
+	return a / b;
+}
+template<class t>
+t square(t n) {
+	return n * n;
+}
+template<class t>
+t cube(t n) {
+	return n * n * n;
+}
+int  factorial(int n) {
+	int fact = 1;
+	for (int i = 1; i <= n; i++) {
+		fact = fact * i;
+	}
+	return  fact;
+}
+bool isEven(int n) {
+	if (n % 2 == 0) {
+		return 1;
+	}
+	else {
+		return 0;
+	}
+}
+bool isPrime(int n) {
+	int counter = 0;
+	for (int i = 1; i <= n; i++) {
+		if (n % i == 0) {
+			counter++;
+		}
+	}
+	if (counter == 2) {
+		return 1;
+	}
+	else {
+		return 0;
+	}
+}
+int gcd(int a, int b) {
+	while (b != 0) {
+		int r = a % b;
+		a = b;
+		b = r;
+	}
+	return a;
+}
+int lcm(int a, int b) {
+	while (b != 0) {
+		int r = a % b;
+		a = b;
+		b = r;
+	}
+	int gcd = a;
+	return gcd / a * b;
+}
+template<class t>
+t average(t a, t b) {
+	return (a + b) / 2;
+}
+int max(int a, int b) {
+	int max = -1;
+	if (a >= b) {
+		max = a;
+	}
+	else {
+		max = b;
+	}
+	return max;
+}
+int min(int a, int b) {
+	int min = -1;
+	if (a <= b) {
+		min = a;
+	}
+	else {
+		min = b;
+	}
+	return min;
+}
+int sumToN(int n) {
+	int sum = 0;
+	for (int i = 1; i <= n; i++) {
+		sum += i;
+	}
+	return sum;
+}
+double areaCircle(double r) {
+	return 3.14 * (r * r);
+}
+double areaTriangle(int b, int h) {
+	return (1 / 2) * b * h;
+}
+long power(int a, int b) {
+	return (a ^ b);
+}
+int modulus(int a, int b) {
+	return a % b;
+}
+int simpleInterest(int p, int t, int r) {
+	return (p * t * r) / 100;
+}
+int main() {
+
+
+}
