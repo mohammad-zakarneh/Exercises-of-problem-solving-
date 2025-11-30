@@ -1,0 +1,45 @@
+
+#include <iostream>
+using namespace std;
+
+template <class t>
+t add(t a, t b) {
+	return a + b;
+}
+template <class t>
+t sup(t a, t b) {
+	return a - b;
+}
+template <class t>
+t multiply(t a,t b) {
+	return a * b;
+	}
+template <class t>
+t modulus(t a, t b)
+{
+	return a % b;
+}
+template <class t>
+t square(t n) {
+	return n * n;
+}
+template <class t>
+t cube(t n) {
+	return n * n * n;
+}
+template <class t>
+void encrypts(t a[], int n) {
+	for (int i = 0; i < n; i++) {
+		int q1 = add(i, n);
+		int q2 = square(cube( i));
+		int q3 = sup(q2, cube(q1));
+		a[i] = q3;
+	}
+}
+
+
+int main()
+{
+	
+	
+}
